@@ -1,0 +1,19 @@
+{
+  "name": "mcpify-cloud",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-tenant remote MCP hosting service for MCPify website snapshots",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20.11.0" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "zod": "^3.25.0"
+  }
+}

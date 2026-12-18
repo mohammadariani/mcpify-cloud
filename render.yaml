@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: mcpify-cloud
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    disk:
+      name: mcpify-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 8787
+      - key: DATA_DIR
+        value: /app/data
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: MCPIFY_ADMIN_TOKEN
+        sync: false
